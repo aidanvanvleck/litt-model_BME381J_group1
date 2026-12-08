@@ -1,0 +1,7 @@
+canine,detector radius (mm),power (W),static (W/cm2),dynamic at laser-on (W/cm2),dynamic at laser-off (W/cm2),ratio off/on,time to -50% (s)
+canine1,10.08,10,0.664,0.664,0.042,0.06,20
+canine2,10.05,10,0.680,0.680,0.039,0.06,30
+canine3,10.05,10,0.680,0.680,0.031,0.05,30
+canine4,10.08,15,0.884,0.884,0.022,0.02,20
+canine5,10.08,15,0.884,0.884,0.022,0.02,20
+canine6,10.08,15,0.884,0.884,0.012,0.01,20

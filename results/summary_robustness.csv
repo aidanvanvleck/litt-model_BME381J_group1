@@ -1,0 +1,12 @@
+Variant,Notes,Static MAE (mm),Dynamic MAE (mm),Dynamic bias (mm),Static - dynamic gap (mm),Smallest gap (mm),Dynamic < static
+"Baseline, at laser-off","Fixed 25 C wall, no cooldown",2.62,0.53,-0.26,2.87,1.82,6/6
+"HEADLINE: 10 min cooldown, coolant on",Fixed 25 C wall,2.98,0.48,0.16,2.82,1.74,6/6
+"10 min cooldown, coolant off",Insulated wall after laser-off,2.99,0.50,0.19,2.79,1.71,6/6
+Convective wall h = 3400 W/m2K,"Polycarbonate + coolant, cooldown on",3.16,0.60,0.37,2.79,1.70,6/6
+Convective wall h = 1700 W/m2K,"Polycarbonate + coolant, cooldown on",3.29,0.84,0.75,2.55,1.53,6/6
+Convective wall h = 850 W/m2K,"Polycarbonate + coolant, cooldown on (ruled out by probes)",3.49,1.31,1.31,2.18,1.25,6/6
+Convective wall h = 250 W/m2K,"Polycarbonate + coolant, cooldown on (ruled out by probes)",3.92,2.51,2.51,1.41,0.68,6/6
+"Vaporization, fixed wall","Latent heat at 100 C, cooldown on",2.97,0.95,-0.79,3.76,2.50,6/6
+"Vaporization, h = 1700",Latent heat + convective wall,3.23,1.00,-0.89,4.12,2.92,6/6
+Sensitivity sweep (baseline + 18 cases),"Optical properties +/-1 SD (provisional), A_opt x0.01-x100, MC seed; laser-off",2.02 to 2.51,0.42 to 0.89,-0.71 to 0.15,2.29 to 3.21,1.03,5/5 in all 19 runs
+980 nm (simulation only),Cooldown on; no 980 nm MRI exists,-,-,-,2.86,1.80,6/6

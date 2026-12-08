@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# Simulation output: large (~490 MB) and fully regenerable from experiments/
+results/**/*.npz
+results/*.log
+
+# Figures and images extracted from published papers (copyright stays with
+# the publishers); the digitized numbers we use are kept as CSV/JSON
+cao_figures/
+results/validation/source_figures/
+YaroslavskyFigures/*.png
+
+# Personal working notes
+ToDo.txt
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
